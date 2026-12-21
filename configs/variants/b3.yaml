@@ -1,0 +1,5 @@
+# B3: same agent + citation checks (identity, quote, support) and bounded repair.
+name: B3
+retrieval: true
+verify: true
+extra_research_pass: false

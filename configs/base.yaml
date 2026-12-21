@@ -1,0 +1,46 @@
+# Shared settings for every variant. Variant files (configs/variants/*.yaml) override keys.
+# Frozen (git tag frozen-v1) after dev pilot, before any test-set run.
+
+seed: 42
+
+llm:
+  backend: api            # api: reported numbers | local: development and demo
+  api:
+    base_url: https://openrouter.ai/api/v1
+    model: qwen/qwen3.5-9b   # OpenRouter id, checked 8 Dec 2026 ($0.085 in / $0.125 out per M)
+    api_key_env: OPENROUTER_API_KEY
+    extra_body:
+      provider:            # pin one provider for the whole experiment
+        order: ["PrimeIntellect"]   # answered the first API test (20 Dec); no fallbacks
+        allow_fallbacks: false
+      reasoning: {enabled: false}  # non-thinking mode (0 reasoning tokens in the first test)
+      usage: {include: true}       # OpenRouter returns the cost of each call
+  local:
+    base_url: http://localhost:11434/v1
+    model: qwen3.5:9b        # same model, 4-bit (~6.6 GB); try qwen3.5:9b-mlx for speed
+    api_key_env: null
+  # Sampling for non-thinking mode; runs differ by seed (3 runs per scenario).
+  temperature: 0.7
+  top_p: 0.8
+  max_tokens: 1500
+
+agent:
+  max_steps: 8            # planner actions in the first research phase
+  repair_steps: 3         # planner actions per B3 repair round (2 rounds -> 6)
+  extra_pass_steps: 6     # planner actions in the B2-extra pass (= B3's repair research budget)
+  max_claims: 5           # claims per answer (same for all variants)
+  search_k: 5
+  per_doc: 2              # max passages per decision in one search result
+
+budget:                   # hard ceilings, identical for all retrieval variants
+  max_llm_calls: 40
+  max_tool_calls: 20
+
+checker:                  # used only when a variant sets verify: true
+  quote_threshold: 0.90   # fuzzy match ratio for a quote to count as found
+  max_repair_rounds: 2
+
+paths:
+  corpus: data/corpus/corpus.parquet
+  index_dir: data/index
+  runs_dir: runs

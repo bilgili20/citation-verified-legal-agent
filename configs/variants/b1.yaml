@@ -1,0 +1,5 @@
+# B1: closed-book diagnostic baseline. No retrieval, no checker.
+name: B1
+retrieval: false
+verify: false
+extra_research_pass: false

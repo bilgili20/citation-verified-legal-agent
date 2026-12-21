@@ -1,0 +1,65 @@
+{
+  "dataset": "erdem-erdem/Turkish-Law-Documents-700k-clustered",
+  "dataset_revision": "76f606deedb89158766d65e8ebfbd52532a8324e",
+  "built_at": "2026-12-08T07:30:34+00:00",
+  "seed": 42,
+  "max_docs": 5000,
+  "filter": {
+    "chambers": [
+      "22HD",
+      "7HD",
+      "9HD",
+      "HGK"
+    ],
+    "overtime": "fazla\\s+(?:mesai|çalışma)",
+    "proof": "tanık|puantaj|bordro|ispat|hakkaniyet\\s+indirim"
+  },
+  "funnel": {
+    "all_rows": 702295,
+    "yargitay": 635000,
+    "target_chambers": 55324,
+    "overtime_mention": 19285,
+    "overtime_and_proof": 13326,
+    "after_dedup_identifier": 13156,
+    "after_dedup_text": 13156,
+    "final": 5000
+  },
+  "by_chamber": {
+    "9HD": 2500,
+    "22HD": 1634,
+    "7HD": 558,
+    "HGK": 308
+  },
+  "by_year": {
+    "2000": 1,
+    "2003": 1,
+    "2005": 1,
+    "2006": 3,
+    "2007": 1,
+    "2008": 3,
+    "2009": 2,
+    "2010": 23,
+    "2011": 14,
+    "2012": 102,
+    "2013": 497,
+    "2014": 744,
+    "2015": 771,
+    "2016": 528,
+    "2017": 320,
+    "2018": 564,
+    "2019": 483,
+    "2020": 222,
+    "2021": 115,
+    "2022": 203,
+    "2023": 195,
+    "2024": 166,
+    "2025": 41
+  },
+  "unparsed_dates": 0,
+  "chars": {
+    "median": 6596,
+    "min": 999,
+    "max": 105475
+  },
+  "corpus_sha256": "86250ed6f990610f16cced6e4cae9600f0f492d4e134fe17f888dec2e0789bda"
+}

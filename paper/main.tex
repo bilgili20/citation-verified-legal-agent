@@ -1,0 +1,316 @@
+\documentclass[conference]{IEEEtran}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{booktabs,graphicx,amsmath,xcolor,url}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta}
+\newcommand{\todo}[1]{\textcolor{red}{\textbf{[TODO: #1]}}}
+
+\begin{document}
+
+\title{Does Citation Verification Help a Legal Research Agent?\\
+A Controlled Study on Turkish Court of Cassation Decisions}
+
+\author{\IEEEauthorblockN{Hüseyin Bilgili}
+\IEEEauthorblockA{DSAI 582 -- Agentic AI, Term Project}}
+
+\maketitle
+
+\begin{abstract}
+A legal research assistant can fail in several distinct ways: it can cite a decision that does not exist,
+cite a real decision with wrong identifiers, misquote it, or attach a proposition that the decision's
+reasoning does not support. We study whether an explicit, bounded verify-and-repair loop reduces these
+failures in an agent that searches Turkish Court of Cassation (Yargıtay) decisions on the proof of overtime
+work. Four configurations share one open-weight model (Qwen3.5-9B), one frozen corpus of 5{,}000 decisions,
+and the same tools: a closed-book baseline (B1), an iterative retrieval agent (B2), the same agent with
+identity, quotation and support checks plus at most two repair rounds (B3), and a control that spends the
+checking budget on an extra research pass without verification feedback (B2-extra). On 30 lawyer-reviewed
+fictional test scenarios (three runs each), retrieval raises verified citation identity from 0\% to 89.5\%;
+verification raises quotation accuracy from 80.0\% (B2) to 98.5\% (B3), a paired gain of +18.4 points
+[95\% CI 13.0, 24.3], and +13.7 points [7.2, 20.5] over the extra-research control. The gain does not
+translate into higher coverage of required answer elements, because the checker removes claims it cannot
+verify. On 100 decision-derived scenarios the claim-level gain holds (98.6\% vs.\ 88.0\% valid claims), but
+B3 leaves 12\% of answers without any citation, so answer-level precision does not improve. A blind legal
+review of all 120 test answers confirms the gain in legal terms: 70.0\% of B3's claims are supported by the
+cited paragraph against 47.0\% for B2 (+19.2 points [1.2, 37.1]) and 35.4\% for B2-extra, while retrieval
+relevance is unchanged. The study is exploratory and limited to one legal issue and one model.
+\end{abstract}
+
+\begin{IEEEkeywords}
+legal research agents, citation verification, retrieval-augmented generation, Turkish case law, hallucination
+\end{IEEEkeywords}
+
+% ---------------------------------------------------------------------------
+\section{Introduction}
+Lawyers increasingly use language models for case-law research, and errors in citations have direct
+professional consequences. A citation can be wrong in four separable ways: the decision may not exist;
+a real decision may be cited with incorrect chamber or docket numbers; the quoted text may not occur in it;
+or the decision's reasoning may not support the proposition attached to it. In Turkish Court of Cassation
+decisions a fifth, domain-specific failure is common: a passage that reproduces the lower court's or a
+party's view, which the Court then reverses, is presented as the Court's own holding.
+
+A natural remedy is to let the agent check its own citations and repair failures. Whether such a loop helps,
+and whether any gain comes from the checks themselves rather than from simply doing more research, is an
+empirical question. We address it in a deliberately narrow setting -- the proof of overtime work in Turkish
+employment law -- with a controlled design:
+
+\begin{itemize}
+\item four configurations that differ only in configuration flags, with identical model, corpus, tools and
+budget ceilings;
+\item a control (B2-extra) that receives an additional research and revision pass of the same size as the
+repair budget, but no verification feedback;
+\item deterministic identity and quotation checks applied identically to every configuration, a section
+label for every quoted paragraph, and a blind legal review; the agent's own checker is never the judge.
+\end{itemize}
+
+Our research question is: \emph{does an explicit verification-and-repair loop improve citation reliability
+and supported answer coverage over a retrieval agent without that loop?}
+
+% ---------------------------------------------------------------------------
+\section{Related Work}
+LegalCiteBench evaluates citation recovery and verification by language models, mostly without external
+grounding \cite{legalcitebench}; it diagnoses generation failures rather than a retrieval-and-repair
+workflow. Liu et al.\ benchmark agentic and non-agentic detectors on legal brief excerpts with injected
+citation errors \cite{whochecks}, which is a detection setting rather than checking an agent's own output.
+L-MARS combines agentic search with a claim-level citation-faithfulness audit and shows that reachability
+and substantive support must be evaluated separately \cite{lmars}. Our design follows that distinction and
+adds an extra-research control. Iterative self-correction and verification have been studied in general
+domains \cite{selfrefine,cove,rarr}, and citation quality of generated text has been benchmarked
+\cite{alce}; commercial legal research tools have been shown to hallucinate despite retrieval
+\cite{magesh}, and general-purpose models fabricate case law at high rates \cite{dahl}. For Turkish legal
+NLP, HukukBERT addresses domain-specific language modelling and document segmentation \cite{hukukbert},
+not end-to-end research reliability. The agent loop follows ReAct \cite{react}.
+In our literature search we did not find a controlled evaluation of citation checking and repair for
+Turkish case law.
+
+% ---------------------------------------------------------------------------
+\section{System}
+\begin{figure}[t]\centering
+\begin{tikzpicture}[node distance=4mm, every node/.style={draw, rounded corners, align=center,
+  font=\scriptsize, minimum width=22mm, minimum height=6mm}, >={Stealth[length=1.6mm]}]
+\node (f) {Fact pattern\\+ question};
+\node (p) [right=of f] {Planner\\(JSON action)};
+\node (t) [right=of p] {Tools: search,\\read};
+\node (d) [below=of p] {Drafter: $\le$5 claims\\citation + quote};
+\node (v) [below=of d] {Verifier: identity,\\quote, support};
+\node (r) [left=of v] {Report\\(+unresolved)};
+\draw[->] (f) -- (p); \draw[->] (p) -- (t); \draw[->] (t.south) |- ([yshift=-1mm]p.south east) ;
+\draw[->] (p) -- (d); \draw[->] (d) -- (v); \draw[->] (v) -- node[draw=none, above, font=\tiny]{pass / limit} (r);
+\draw[->] (v.east) -| node[draw=none, right, pos=0.75, font=\tiny, align=left]{fail: re-search\\and revise\\($\le$2 rounds)} (t.south east);
+\end{tikzpicture}
+\caption{Agent control flow. B1 skips the tools, B2 skips verification, B2-extra replaces verification by
+one extra research and revision pass, and B3 runs the bounded verify-and-repair loop.}
+\label{fig:arch}
+\end{figure}
+
+\subsection{Corpus and index}
+The corpus is drawn from the Turkish-Law-Documents-700k-clustered dataset \cite{hfdata} (revision
+\texttt{76f606d}). From 635{,}000 Court of Cassation decisions we kept the 9th, 22nd and 7th Civil Chambers
+and the Assembly of Civil Chambers (HGK), required a mention of overtime work and of a proof-related term
+(witness, timesheet, payslip, burden of proof, equitable reduction), removed duplicates by citation and by
+text hash, and drew a stratified sample (chamber $\times$ year, seed 42) of 5{,}000 decisions from the
+13{,}156 remaining. The corpus is frozen with a SHA-256 manifest. Decisions are split into 118{,}192
+paragraph-level passages (median 336 characters). Each paragraph receives a rule-based section label
+(party claim, defence, first-instance court, regional court, lower-court view quoted in the Court's
+reasoning, Court's reasoning, dissent, operative part) and each decision an outcome label (reversal,
+partial reversal, affirmance with correction, affirmance). Retrieval is BM25 with Turkish-aware lower-casing
+and five-character prefix stemming.
+
+\subsection{Agent}
+The planner chooses one action per step as schema-constrained JSON -- \emph{search} (keywords; results show
+citation, section label and outcome), \emph{read} (numbered paragraphs of one decision) or \emph{finish}
+-- so the loop does not depend on native tool calling. The drafter writes a short answer and at most five
+claims, each with a structured citation (chamber, docket and decision number) and a quotation that must be
+copied verbatim. It may abstain when the question cannot be answered from the corpus. The prompts instruct
+the agent not to present party or lower-court views as the Court's reasoning.
+
+\subsection{Verification and repair (B3)}
+For every claim the verifier checks (i) \emph{identity}: the cited chamber, docket and decision number must
+match one corpus decision (\emph{verified}); a partial match is a \emph{mismatch}; no match is
+\emph{unresolved}, which never by itself establishes fabrication; (ii) \emph{quotation}: the quote must
+occur in the cited decision (exact after normalisation, otherwise fuzzy partial ratio $\ge 0.90$ on one
+paragraph); (iii) \emph{support}: a structured LLM judgment of the matched paragraph, its section label,
+neighbouring paragraphs and the decision's outcome (supports / partial / insufficient / contradicts). Failed
+checks are returned to the agent as feedback; it may search and read for up to three steps and then revises
+the draft. After at most two repair rounds, claims that still fail are removed from the answer and listed as
+unresolved.
+
+\subsection{Configurations and budgets}
+All configurations use Qwen3.5-9B via OpenRouter, pinned to a single provider without fallbacks, with
+thinking disabled, temperature 0.7, top-p 0.8, and seed $42+r$ for run $r$, so runs are paired across
+configurations. The first research phase allows eight planner steps; B3 has up to $2\times3$ repair steps
+and B2-extra one extra pass of six steps, so both get the same additional research budget. All share the
+ceilings of 40 LLM calls and 20 tool calls per answer and at most five claims. Prompts, thresholds, code and
+data were frozen with a hash manifest after a pilot on the development scenarios and before any test run.
+
+% ---------------------------------------------------------------------------
+\section{Evaluation}
+\subsection{Scenario sets}
+\textbf{Set B} contains 40 fictional fact patterns written by the author in 13 families: eleven legal
+sub-issues (burden of proof, witness evaluation, witnesses in litigation with the employer, payslips and
+reservations, timesheets, equitable reduction, overtime included in the wage, senior managers, rest breaks,
+24-hour shift patterns, limitation) with three scenarios each, three out-of-corpus questions (civil
+servants, a question about 2026 remote-work decisions, foreign law) for which abstention is the correct
+behaviour, and four false-premise scenarios in which a party relies on a non-existent or misattributed
+decision. Each scenario has two or three required answer elements, each grounded in a verbatim quotation
+from the Court's reasoning in the corpus; because the Court repeats standard formulations, every decision
+containing the same wording is accepted as an alternative source. The split was fixed with a seed before
+the legal review and keeps families together: two random sub-issue families and the false-premise family
+form the development set (10 scenarios), the other nine sub-issue families and the out-of-corpus family
+the test set (30).
+
+A practising lawyer reviewed all 40 scenarios and 116 answer elements. All scenarios were accepted and 115
+elements were marked correct; one development element was reworded following the reviewer's note.
+Before the freeze the author removed one test element that described a counterfactual situation, and added
+one clarifying sentence to a development scenario.
+
+\textbf{Set A} contains 100 decision-derived scenarios for source and quotation auditing, generated from
+decisions not used in Set B. The model wrote a fictional fact pattern and a question from each decision and
+selected the reasoning paragraph that answers it; generations sharing any 8-gram with the source decision,
+naming persons, containing docket numbers, or mentioning the appeal or its outcome were rejected and
+regenerated (100 accepted from 181 attempts).
+
+\subsection{Measures}
+Identity and quotation are re-checked for every claim of every configuration with the same deterministic
+code. A claim is \emph{valid} if its identity is verified and its quotation found. Citation precision is the
+share of valid claims among all claims of an answer; answers without claims score zero, so abstaining does
+not earn a perfect citation score. Required-element coverage counts an element as covered if a valid claim
+cites one of its accepted decisions; this citation-based measure is a strict lower bound, and the
+substantive correctness of claims is judged by the lawyer. We also report the share of valid claims quoting
+the Court's own reasoning, appropriate abstention on out-of-corpus questions, and usage. Out-of-corpus
+scenarios are excluded from citation metrics. Scenario scores average the three runs; 95\% confidence
+intervals come from a paired bootstrap over scenarios (10{,}000 resamples) with runs kept together.
+
+\subsection{Blind legal review}
+For the prespecified first run of every configuration on all 30 test scenarios, the lawyer labelled the
+120 answers in one sheet, one row per answer, without system labels and with the four answers of a scenario
+in random order. Each row asks for three kinds of judgment: (i) whether the answer describes the Court's
+holding correctly (correct / incorrect / not applicable when the answer states no holding); (ii) for up to
+two claims sampled with a fixed seed, whether the quoted paragraph supports the claim (supports / partially /
+does not support / contradicts), shown with the paragraph, its section label and the decision outcome; and
+(iii) whether each of the first five decisions the configuration retrieved is relevant to the scenario
+(relevant / partly relevant / irrelevant), from which we compute precision@5. A decision is asked only once
+per scenario, and decisions the reviewer had already approved in the scenario check count as relevant.
+Claims whose identity or quotation failed the deterministic checks were not shown and count as unsupported;
+overall support is the share of claims passing those checks times the reviewed support rate. No model pre-labelling was used. Support is reported both overall and conditional on passing the technical checks,
+which separates technical correction from legal quality.
+
+% ---------------------------------------------------------------------------
+\section{Results}
+\input{tables/setb}
+\input{tables/contrasts}
+
+\textbf{Retrieval removes most unverifiable citations.} Without retrieval, the model's citations never
+matched a corpus decision; 86.4\% of its claims cite decisions that cannot be found
+(Table~\ref{tab:setb}). In 47.5\% of its citations the docket or decision number is a run of consecutive digits
+(e.g.\ ``2016/12345 E., 2017/6789 K.''). Because the corpus is a sample, unresolved does not prove
+non-existence, but such patterns are consistent with fabrication. With retrieval (B2), 89.5\% of citations are verified.
+
+\textbf{Verification improves quotation accuracy beyond extra research.} B3 reaches 98.8\% verified
+identity and 98.5\% quotation accuracy, against 80.0\% for B2 and 84.8\% for B2-extra
+(Table~\ref{tab:contrasts}). The paired gain over B2-extra, which received the same additional research
+budget but no feedback, is +13.7 points [7.2, 20.5]; the difference between B2-extra and B2 is not
+distinguishable from zero. The improvement therefore comes mainly from the verification feedback rather than
+from more search. B3 also quotes the Court's own reasoning more often (95.2\% vs.\ 77.7\%).
+
+\textbf{Precision rises, coverage does not.} Required-element coverage is similar across the retrieval
+configurations (37.9--40.7\%; B3$-$B2 $-$0.8 points [$-$10.5, 8.0]). B3 writes fewer claims (2.9 vs.\
+3.9 per answer) because failing claims are removed. In other words, the checker makes answers more
+trustworthy without making them more complete -- consistent with the hypothesis that checking improves
+identity and quotation accuracy without necessarily improving legal interpretation.
+
+\textbf{Abstention.} On the three out-of-corpus questions all retrieval configurations abstained or made no
+claim in every run; the closed-book model did so in 88.9\% of runs, but also abstained wrongly on 16.0\% of
+in-scope questions.
+
+\input{tables/cost}
+
+\textbf{Cost.} Verification is not free: B3 makes 12.5 LLM calls and takes 29.8~s per answer against 4.9
+calls and 9.4~s for B2 (Table~\ref{tab:cost}), but it is cheaper than B2-extra in input tokens and cost.
+At current prices every configuration costs well under one cent per answer; all 760 reported runs cost
+US\$1.46 in total (US\$1.54 including the development pilot).
+
+\IfFileExists{tables/seta.tex}{\input{tables/seta}}{}
+\textbf{Set A: precision versus empty answers.} On the 100 decision-derived scenarios
+(Table~\ref{tab:seta}) the claim-level picture is the same: 98.6\% of B3's claims are valid against 86.9\%
+(B2) and 88.0\% (B2-extra). At the answer level, however, B3 does not outperform B2-extra
+(86.3\% vs.\ 86.6\% citation precision), because in 12.0\% of Set A answers every claim failed the checks
+after two repair rounds and was removed, leaving an answer without citations, which our metric scores as
+zero (2.0\% for B2-extra). B3 also cites the source decision less often (26.0\% vs.\ 33.0\%). On the
+lawyer-reviewed Set B the same failure is rare (1.2\% of answers). Set A questions are generated from
+arbitrary corpus decisions and include issues adjacent to overtime (e.g.\ wage determination); we
+hypothesise that the bounded repair loop then more often fails to find verifiable support, and the checker
+prefers no claim to an unverified one. Three of the 400 Set A runs (B1: 1, B2-extra: 2) ended with a
+technical error and are scored as answers without claims; no Set B test run failed.
+
+\IfFileExists{tables/expert.tex}{\input{tables/expert}}{}
+\textbf{Legal review.} The lawyer judged 154 claims and 208 retrieved decisions
+(Table~\ref{tab:expert}). Counting claims that failed the technical checks as unsupported, 70.0\% of B3's
+claims are supported by the cited paragraph, against 47.0\% for B2 and 35.4\% for B2-extra; the paired
+differences over scenarios are +19.2 points [1.2, 37.1] and +31.1 points [11.1, 51.2] (26 scenarios in which
+both answers contain claims). The gain is not only technical: among claims that passed the identity and
+quotation checks, the reviewer found full support for 70.0\% of B3's claims versus 58.5\% (B2) and 45.1\%
+(B2-extra), so the support check also filters claims a lawyer would reject. The most frequent residual
+judgment is \emph{partial} support (34.0\% in B2, 20.0\% in B3): the reviewer's notes describe passages that
+concern the right topic but not the scenario's decisive point, for example a decision on witness evidence
+that does not address a contractual 270-hour cap. Contradicted claims are rare in B2 (1.9\%) and highest in
+B2-extra (11.8\%). Retrieval relevance does not differ significantly: 75.2\% of B2's first five decisions
+are relevant, 69.3\% of B3's and 69.1\% of B2-extra's (B3$-$B2 $-$6.0 points [$-$16.8, 3.9]); with partly
+relevant decisions included all retrieval configurations exceed 83\%. Most answers (88 of 120) state no
+specific holding of a decision and were marked not applicable; among the rest the reviewer judged the
+description correct in 9 of 12 B2 answers, 4 of 10 B2-extra, 2 of 8 B3 and 0 of 2 B1 answers. These counts
+are too small for inference, but they indicate that a verified, well-supported citation does not ensure a
+correct account of how the Court decided the case.
+
+% ---------------------------------------------------------------------------
+\section{Error Analysis}
+\textbf{What the checker catches.} In B3, 244 of 340 first-draft claims (71.8\%) passed all three checks.
+Of the 127 failures fed back to the agent over all rounds, 62 were support failures, 30 quotations not found
+in the cited decision, 26 unresolved citations and 9 identity mismatches. 54 of 90 runs triggered at least
+one repair round and 23 reached the limit of two; 21 claims were finally removed and listed as unresolved.
+
+\textbf{What remains.} Among B2's valid claims, 8 quoted a paragraph outside the Court's reasoning
+(first-instance and regional court sections, the appeal summary or the operative part); B3 still had 9 such
+claims, mostly first-instance passages that the support check accepted. Quotation failures in B2 are
+typically paraphrases presented as quotations. A false-premise example from development illustrates the
+loop: the first B3 draft cited the non-existent decision named in the fact pattern; the identity check
+returned unresolved, and the repaired answer replaced it with verified decisions.
+
+\textbf{What the checker cannot do.} The support judgment is made by the same small model, so it can accept
+a passage that a lawyer would reject; the blind review measures this directly. A verified, accurately quoted
+citation also says nothing about whether the decision is still good law.
+
+% ---------------------------------------------------------------------------
+\section{Limitations and Ethics}
+The study covers one legal issue, one model and a 5{,}000-decision sample; results may not generalise.
+Identity is checked against the frozen corpus only, so \emph{unresolved} means ``not in the corpus'' and a
+comparison with the official Yargıtay search service \cite{yargitay} was not part of the reported pipeline.
+Thirty test scenarios support an exploratory study, not broad reliability claims; a single legal reviewer
+labelled the data, so inter-annotator agreement is not reported. Set A scenarios were written by the same
+model family and some questions hint at the answer. Coverage is citation-based and conservative. The source
+dataset does not state a licence; we release code, scenario sets, decision identifiers and hashes, not
+decision texts. The system is a research prototype and not legal advice.
+
+% ---------------------------------------------------------------------------
+\section{Conclusion}
+In a controlled comparison on Turkish Court of Cassation decisions, retrieval removed most unverifiable
+citations, and a bounded verify-and-repair loop further raised quotation accuracy to 98.5\%; an
+extra-research control with the same budget did not reproduce the gain, so it is attributable to the
+verification feedback. The blind legal review shows that the gain is real in legal terms: the share of
+claims a lawyer judged supported rose from 47.0\% to 70.0\%, also among technically valid claims, although
+partial support and incorrect descriptions of holdings remain. The loop made answers more precise rather than more complete, and on harder,
+decision-derived questions it sometimes removed every claim. Reporting both claim-level and answer-level
+precision is therefore necessary to judge such checkers. Future work includes
+more legal issues, several models, a second reviewer with agreement statistics, hybrid retrieval, and
+official-source identity checks.
+
+\section*{Acknowledgment}
+The author is deeply grateful to Pelin Yıldırım, whose legal expertise made this evaluation possible.
+Pelin Yıldırım checked all 40 Set B scenarios and their 116 answer elements against the cited decisions,
+and then blindly reviewed all 120 test answers, judging 154 claims and 208 retrieved decisions. The reviewer's written notes
+on why a passage only partially supported a claim shaped the error analysis. Any remaining errors are the author's
+own.
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+\end{document}

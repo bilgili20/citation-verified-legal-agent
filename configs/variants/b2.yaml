@@ -1,0 +1,5 @@
+# B2: iterative retrieval agent without an explicit checker (control).
+name: B2
+retrieval: true
+verify: false
+extra_research_pass: false

@@ -1,0 +1,27 @@
+.venv/
+.env
+__pycache__/
+.pytest_cache/
+.DS_Store
+data/raw/
+data/corpus/corpus.parquet
+data/index/
+runs/
+review/
+
+# not part of the code repository
+.claude/
+.vscode/
+submission_code/
+overleaf_paper/
+docs/kararlar/
+docs/video_*
+demo/out/
+eval/annotations/*.xlsx
+eval/annotations/stage2_key.json
+Kopya*.xlsx
+*.zip
+*.pdf
+*.docx
+*.pptx
+~$*

@@ -1,0 +1,32 @@
+{
+  "seed": 42,
+  "decided": "2026-12-20, before any system output was seen",
+  "method": "one test scenario per test family; F6/F8/F9/F10 fixed to the scenarios flagged as legally riskiest (B18,B22,B26,B29); other families random.Random(42).choice in family order",
+  "fixed": {
+    "F6": "B18",
+    "F8": "B22",
+    "F9": "B26",
+    "F10": "B29"
+  },
+  "drawn": {
+    "F1": "B03",
+    "F3": "B07",
+    "F4": "B10",
+    "F5": "B15",
+    "F7": "B20",
+    "F12": "B34"
+  },
+  "ids": [
+    "B03",
+    "B07",
+    "B10",
+    "B15",
+    "B18",
+    "B20",
+    "B22",
+    "B26",
+    "B29",
+    "B34"
+  ],
+  "use": "legal reviewer checks answer key for these 10, then judges all 4 variants' answers on them (1 prespecified run)"
+}

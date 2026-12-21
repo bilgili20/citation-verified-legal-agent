@@ -1,0 +1,1043 @@
+{
+ "file": "eval/annotations/stage1_returned.xlsx",
+ "package": "stage-1 package of 13 Dec (40 scenarios, 116 elements)",
+ "scenarios": {
+  "n": 40,
+  "Evet": 40
+ },
+ "elements": {
+  "n": 116,
+  "Doğru": 115,
+  "Düzelt": [
+   {
+    "row": 10,
+    "scenario": "B04",
+    "element": "E2",
+    "label": "DÜZELT",
+    "note": "Tanıkların davacı ile birlikte çalıştıkları döneme ait ve gördükleri kısımlar için tanıklıklarına başvurulur. Bilmedikleri ve görgüleri olmadıkları kısımlar için beyanları dikkate alınmaz."
+   }
+  ]
+ },
+ "note_on_values": "element cells hold Excel TRUE instead of the dropdown text 'Doğru'; read as Doğru",
+ "changes_after_review": [
+  "B04-E2 (dev) reworded per reviewer note",
+  "B12-E3 (test) removed by the author before the freeze: counterfactual element (reviewer had marked it correct)",
+  "B33 facts (dev): one clarifying sentence added before the freeze; the reviewer saw the earlier wording"
+ ],
+ "events": [
+  {
+   "scenario": "B01",
+   "label": "Evet",
+   "note": null
+  },
+  {
+   "scenario": "B02",
+   "label": "Evet",
+   "note": null
+  },
+  {
+   "scenario": "B03",
+   "label": "Evet",
+   "note": null
+  },
+  {
+   "scenario": "B04",
+   "label": "Evet",
+   "note": null
+  },
+  {
+   "scenario": "B05",
+   "label": "Evet",
+   "note": null
+  },
+  {
+   "scenario": "B06",
+   "label": "Evet",
+   "note": null
+  },
+  {
+   "scenario": "B07",
+   "label": "Evet",
+   "note": null
+  },
+  {
+   "scenario": "B08",
+   "label": "Evet",
+   "note": null
+  },
+  {
+   "scenario": "B09",
+   "label": "Evet",
+   "note": null
+  },
+  {
+   "scenario": "B10",
+   "label": "Evet",
+   "note": null
+  },
+  {
+   "scenario": "B11",
+   "label": "Evet",
+   "note": null
+  },
+  {
+   "scenario": "B12",
+   "label": "Evet",
+   "note": null
+  },
+  {
+   "scenario": "B13",
+   "label": "Evet",
+   "note": null
+  },
+  {
+   "scenario": "B14",
+   "label": "Evet",
+   "note": null
+  },
+  {
+   "scenario": "B15",
+   "label": "Evet",
+   "note": null
+  },
+  {
+   "scenario": "B16",
+   "label": "Evet",
+   "note": null
+  },
+  {
+   "scenario": "B17",
+   "label": "Evet",
+   "note": null
+  },
+  {
+   "scenario": "B18",
+   "label": "Evet",
+   "note": null
+  },
+  {
+   "scenario": "B19",
+   "label": "Evet",
+   "note": null
+  },
+  {
+   "scenario": "B20",
+   "label": "Evet",
+   "note": null
+  },
+  {
+   "scenario": "B21",
+   "label": "Evet",
+   "note": null
+  },
+  {
+   "scenario": "B22",
+   "label": "Evet",
+   "note": null
+  },
+  {
+   "scenario": "B23",
+   "label": "Evet",
+   "note": null
+  },
+  {
+   "scenario": "B24",
+   "label": "Evet",
+   "note": null
+  },
+  {
+   "scenario": "B25",
+   "label": "Evet",
+   "note": null
+  },
+  {
+   "scenario": "B26",
+   "label": "Evet",
+   "note": null
+  },
+  {
+   "scenario": "B27",
+   "label": "Evet",
+   "note": null
+  },
+  {
+   "scenario": "B28",
+   "label": "Evet",
+   "note": null
+  },
+  {
+   "scenario": "B29",
+   "label": "Evet",
+   "note": null
+  },
+  {
+   "scenario": "B30",
+   "label": "Evet",
+   "note": null
+  },
+  {
+   "scenario": "B31",
+   "label": "Evet",
+   "note": null
+  },
+  {
+   "scenario": "B32",
+   "label": "Evet",
+   "note": null
+  },
+  {
+   "scenario": "B33",
+   "label": "Evet",
+   "note": null
+  },
+  {
+   "scenario": "B34",
+   "label": "Evet",
+   "note": null
+  },
+  {
+   "scenario": "B35",
+   "label": "Evet",
+   "note": null
+  },
+  {
+   "scenario": "B36",
+   "label": "Evet",
+   "note": null
+  },
+  {
+   "scenario": "B37",
+   "label": "Evet",
+   "note": null
+  },
+  {
+   "scenario": "B38",
+   "label": "Evet",
+   "note": null
+  },
+  {
+   "scenario": "B39",
+   "label": "Evet",
+   "note": null
+  },
+  {
+   "scenario": "B40",
+   "label": "Evet",
+   "note": null
+  }
+ ],
+ "elements_rows": [
+  {
+   "row": 1,
+   "scenario": "B01",
+   "element": "E1",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 2,
+   "scenario": "B01",
+   "element": "E2",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 3,
+   "scenario": "B01",
+   "element": "E3",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 4,
+   "scenario": "B02",
+   "element": "E1",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 5,
+   "scenario": "B02",
+   "element": "E2",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 6,
+   "scenario": "B02",
+   "element": "E3",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 7,
+   "scenario": "B03",
+   "element": "E1",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 8,
+   "scenario": "B03",
+   "element": "E2",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 9,
+   "scenario": "B04",
+   "element": "E1",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 10,
+   "scenario": "B04",
+   "element": "E2",
+   "label": "DÜZELT",
+   "note": "Tanıkların davacı ile birlikte çalıştıkları döneme ait ve gördükleri kısımlar için tanıklıklarına başvurulur. Bilmedikleri ve görgüleri olmadıkları kısımlar için beyanları dikkate alınmaz."
+  },
+  {
+   "row": 11,
+   "scenario": "B04",
+   "element": "E3",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 12,
+   "scenario": "B05",
+   "element": "E1",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 13,
+   "scenario": "B05",
+   "element": "E2",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 14,
+   "scenario": "B05",
+   "element": "E3",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 15,
+   "scenario": "B06",
+   "element": "E1",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 16,
+   "scenario": "B06",
+   "element": "E2",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 17,
+   "scenario": "B06",
+   "element": "E3",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 18,
+   "scenario": "B07",
+   "element": "E1",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 19,
+   "scenario": "B07",
+   "element": "E2",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 20,
+   "scenario": "B07",
+   "element": "E3",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 21,
+   "scenario": "B08",
+   "element": "E1",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 22,
+   "scenario": "B08",
+   "element": "E2",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 23,
+   "scenario": "B08",
+   "element": "E3",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 24,
+   "scenario": "B09",
+   "element": "E1",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 25,
+   "scenario": "B09",
+   "element": "E2",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 26,
+   "scenario": "B09",
+   "element": "E3",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 27,
+   "scenario": "B10",
+   "element": "E1",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 28,
+   "scenario": "B10",
+   "element": "E2",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 29,
+   "scenario": "B10",
+   "element": "E3",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 30,
+   "scenario": "B11",
+   "element": "E1",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 31,
+   "scenario": "B11",
+   "element": "E2",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 32,
+   "scenario": "B11",
+   "element": "E3",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 33,
+   "scenario": "B12",
+   "element": "E1",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 34,
+   "scenario": "B12",
+   "element": "E2",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 35,
+   "scenario": "B12",
+   "element": "E3",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 36,
+   "scenario": "B13",
+   "element": "E1",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 37,
+   "scenario": "B13",
+   "element": "E2",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 38,
+   "scenario": "B13",
+   "element": "E3",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 39,
+   "scenario": "B14",
+   "element": "E1",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 40,
+   "scenario": "B14",
+   "element": "E2",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 41,
+   "scenario": "B14",
+   "element": "E3",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 42,
+   "scenario": "B15",
+   "element": "E1",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 43,
+   "scenario": "B15",
+   "element": "E2",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 44,
+   "scenario": "B15",
+   "element": "E3",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 45,
+   "scenario": "B16",
+   "element": "E1",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 46,
+   "scenario": "B16",
+   "element": "E2",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 47,
+   "scenario": "B16",
+   "element": "E3",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 48,
+   "scenario": "B17",
+   "element": "E1",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 49,
+   "scenario": "B17",
+   "element": "E2",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 50,
+   "scenario": "B18",
+   "element": "E1",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 51,
+   "scenario": "B18",
+   "element": "E2",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 52,
+   "scenario": "B18",
+   "element": "E3",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 53,
+   "scenario": "B19",
+   "element": "E1",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 54,
+   "scenario": "B19",
+   "element": "E2",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 55,
+   "scenario": "B19",
+   "element": "E3",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 56,
+   "scenario": "B20",
+   "element": "E1",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 57,
+   "scenario": "B20",
+   "element": "E2",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 58,
+   "scenario": "B21",
+   "element": "E1",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 59,
+   "scenario": "B21",
+   "element": "E2",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 60,
+   "scenario": "B21",
+   "element": "E3",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 61,
+   "scenario": "B22",
+   "element": "E1",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 62,
+   "scenario": "B22",
+   "element": "E2",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 63,
+   "scenario": "B22",
+   "element": "E3",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 64,
+   "scenario": "B23",
+   "element": "E1",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 65,
+   "scenario": "B23",
+   "element": "E2",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 66,
+   "scenario": "B23",
+   "element": "E3",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 67,
+   "scenario": "B24",
+   "element": "E1",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 68,
+   "scenario": "B24",
+   "element": "E2",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 69,
+   "scenario": "B24",
+   "element": "E3",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 70,
+   "scenario": "B25",
+   "element": "E1",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 71,
+   "scenario": "B25",
+   "element": "E2",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 72,
+   "scenario": "B25",
+   "element": "E3",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 73,
+   "scenario": "B26",
+   "element": "E1",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 74,
+   "scenario": "B26",
+   "element": "E2",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 75,
+   "scenario": "B26",
+   "element": "E3",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 76,
+   "scenario": "B27",
+   "element": "E1",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 77,
+   "scenario": "B27",
+   "element": "E2",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 78,
+   "scenario": "B27",
+   "element": "E3",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 79,
+   "scenario": "B28",
+   "element": "E1",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 80,
+   "scenario": "B28",
+   "element": "E2",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 81,
+   "scenario": "B28",
+   "element": "E3",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 82,
+   "scenario": "B29",
+   "element": "E1",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 83,
+   "scenario": "B29",
+   "element": "E2",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 84,
+   "scenario": "B29",
+   "element": "E3",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 85,
+   "scenario": "B30",
+   "element": "E1",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 86,
+   "scenario": "B30",
+   "element": "E2",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 87,
+   "scenario": "B30",
+   "element": "E3",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 88,
+   "scenario": "B31",
+   "element": "E1",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 89,
+   "scenario": "B31",
+   "element": "E2",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 90,
+   "scenario": "B31",
+   "element": "E3",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 91,
+   "scenario": "B32",
+   "element": "E1",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 92,
+   "scenario": "B32",
+   "element": "E2",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 93,
+   "scenario": "B32",
+   "element": "E3",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 94,
+   "scenario": "B33",
+   "element": "E1",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 95,
+   "scenario": "B33",
+   "element": "E2",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 96,
+   "scenario": "B33",
+   "element": "E3",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 97,
+   "scenario": "B34",
+   "element": "E1",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 98,
+   "scenario": "B34",
+   "element": "E2",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 99,
+   "scenario": "B34",
+   "element": "E3",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 100,
+   "scenario": "B35",
+   "element": "E1",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 101,
+   "scenario": "B35",
+   "element": "E2",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 102,
+   "scenario": "B35",
+   "element": "E3",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 103,
+   "scenario": "B36",
+   "element": "E1",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 104,
+   "scenario": "B36",
+   "element": "E2",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 105,
+   "scenario": "B36",
+   "element": "E3",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 106,
+   "scenario": "B37",
+   "element": "E1",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 107,
+   "scenario": "B37",
+   "element": "E2",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 108,
+   "scenario": "B37",
+   "element": "E3",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 109,
+   "scenario": "B38",
+   "element": "E1",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 110,
+   "scenario": "B38",
+   "element": "E2",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 111,
+   "scenario": "B38",
+   "element": "E3",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 112,
+   "scenario": "B39",
+   "element": "E1",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 113,
+   "scenario": "B39",
+   "element": "E2",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 114,
+   "scenario": "B40",
+   "element": "E1",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 115,
+   "scenario": "B40",
+   "element": "E2",
+   "label": "Doğru",
+   "note": null
+  },
+  {
+   "row": 116,
+   "scenario": "B40",
+   "element": "E3",
+   "label": "Doğru",
+   "note": null
+  }
+ ]
+}

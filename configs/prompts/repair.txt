@@ -1,0 +1,7 @@
+Taslağındaki bazı iddialar atıf denetiminden geçemedi. Aşağıda her iddia için sorun yazıyor.
+Gerekirse yeni arama yap ya da karar oku; sonra taslağı düzelt:
+- Künyesi doğrulanamayan iddia için kanıt listesindeki doğru kararı kullan ya da iddiayı çıkar.
+- Alıntısı bulunamayan iddiada alıntıyı kararın metninden kelimesi kelimesine kopyala.
+- Paragrafı iddiayı desteklemiyorsa iddiayı paragrafın söylediğine göre daralt, başka bir kararı kullan ya da çıkar.
+- Alt mahkeme görüşüne ya da taraf iddiasına dayanan iddiayı Yargıtay gerekçesine dayandır.
+Denetimden geçen iddiaları değiştirme.

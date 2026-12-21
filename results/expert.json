@@ -1,0 +1,2136 @@
+{
+ "B1": {
+  "answers": 30,
+  "reviewed": 0,
+  "answers_reviewed": 0,
+  "claims_all": 84,
+  "claims_valid": 0,
+  "support_conditional": null,
+  "support_overall": 0.0,
+  "partial_share": null,
+  "unsupported_share": null,
+  "contradicts_share": null,
+  "holding_correct": 0.0,
+  "holding_judged": 2,
+  "holding_na": 28,
+  "relevance_p5": null,
+  "relevance_p5_lenient": null
+ },
+ "B2": {
+  "answers": 30,
+  "reviewed": 53,
+  "answers_reviewed": 27,
+  "claims_all": 122,
+  "claims_valid": 98,
+  "support_conditional": 0.5849056603773585,
+  "support_overall": 0.46984225177853384,
+  "partial_share": 0.33962264150943394,
+  "unsupported_share": 0.05660377358490566,
+  "contradicts_share": 0.018867924528301886,
+  "holding_correct": 0.75,
+  "holding_judged": 12,
+  "holding_na": 18,
+  "relevance_p5": 0.7523809523809524,
+  "relevance_p5_lenient": 0.9017857142857143
+ },
+ "B2-extra": {
+  "answers": 30,
+  "reviewed": 51,
+  "answers_reviewed": 27,
+  "claims_all": 116,
+  "claims_valid": 91,
+  "support_conditional": 0.45098039215686275,
+  "support_overall": 0.3537863421230561,
+  "partial_share": 0.35294117647058826,
+  "unsupported_share": 0.0784313725490196,
+  "contradicts_share": 0.11764705882352941,
+  "holding_correct": 0.4,
+  "holding_judged": 10,
+  "holding_na": 20,
+  "relevance_p5": 0.6913793103448276,
+  "relevance_p5_lenient": 0.8775862068965516
+ },
+ "B3": {
+  "answers": 30,
+  "reviewed": 50,
+  "answers_reviewed": 26,
+  "claims_all": 85,
+  "claims_valid": 85,
+  "support_conditional": 0.7,
+  "support_overall": 0.7,
+  "partial_share": 0.2,
+  "unsupported_share": 0.04,
+  "contradicts_share": 0.06,
+  "holding_correct": 0.25,
+  "holding_judged": 8,
+  "holding_na": 22,
+  "relevance_p5": 0.6928571428571428,
+  "relevance_p5_lenient": 0.8375
+ },
+ "contrasts": {
+  "B3 - B2": {
+   "overall": {
+    "diff": 0.19198717948717947,
+    "lo": 0.012179487179487171,
+    "hi": 0.37115384615384617,
+    "n": 26
+   },
+   "hold_ok": {
+    "diff": -0.8,
+    "lo": -1.0,
+    "hi": -0.4,
+    "n": 5
+   },
+   "p5": {
+    "diff": -0.05952380952380952,
+    "lo": -0.16845238095238096,
+    "hi": 0.03869047619047618,
+    "n": 28
+   }
+  },
+  "B3 - B2-extra": {
+   "overall": {
+    "diff": 0.31057692307692303,
+    "lo": 0.11057692307692307,
+    "hi": 0.5118589743589743,
+    "n": 26
+   },
+   "hold_ok": {
+    "diff": -0.2,
+    "lo": -0.8,
+    "hi": 0.4,
+    "n": 5
+   },
+   "p5": {
+    "diff": -0.02321428571428572,
+    "lo": -0.1375,
+    "hi": 0.09285714285714285,
+    "n": 28
+   }
+  }
+ },
+ "relevance_labels": 208,
+ "relevance_from_stage1": 117,
+ "relevance_missing": [],
+ "problems": [],
+ "notes": [
+  {
+   "code": "GD3",
+   "scenario": "B02",
+   "variant": "B2",
+   "note": "3) Bordrodaki imzaya itiraz ve banka ödemeleri inceleniyor. Yazılı kayıt yokken tanıkla ispat ele alınmıyor."
+  },
+  {
+   "code": "CF4",
+   "scenario": "B07",
+   "variant": "B3",
+   "note": "1) Tanıkların dava açtığı, tarafın temyiz itirazında geçiyor. Bozma başka gerekçelere dayanıyor.\n3) Müdürün çalışma düzeni ve çelişkili beyanlar inceleniyor. Tanıkların husumeti tartışılmıyor."
+  },
+  {
+   "code": "QQ8",
+   "scenario": "B07",
+   "variant": "B2",
+   "note": "Tanıkların işverene dava açmasının etkisi incelenmiyor.\n1) Yaz ve kış mesaisi.\n2) İşe başlama saati.\n3) Şoförün sürüş kayıtları.\n4) Sezon dışı aylar.\n5) Bahçıvanın iş yükü."
+  },
+  {
+   "code": "DZ5",
+   "scenario": "B08",
+   "variant": "B2-extra",
+   "note": "1) Tanığın işçiyle birlikte çalıştığı dönem araştırılıyor. Husumetli tanığı destekleyen yan deliller ele alınmıyor."
+  },
+  {
+   "code": "RW4",
+   "scenario": "B09",
+   "variant": "B2-extra",
+   "note": "2 ve 3) Tanıkların ödeme beyanı bordro tahakkuklarıyla karşılaştırılıyor.\n5) İnceleme, işverene dava açan tanıklar ve başka delil bulunmamasıyla sınırlı."
+  },
+  {
+   "code": "KY7",
+   "scenario": "B10",
+   "variant": "B2-extra",
+   "note": "3) İmzalı bordronun delil gücü açıklanıyor. Tahakkuku aşan çalışmanın tanıkla ispatı tartışılmıyor."
+  },
+  {
+   "code": "PU8",
+   "scenario": "B10",
+   "variant": "B3",
+   "note": "1) İmzalı bordrodaki ödeme karinesi anılıyor. Uyuşmazlık haftalık mesainin 9 mu, 15 saat mi olduğu."
+  },
+  {
+   "code": "OZ2",
+   "scenario": "B11",
+   "variant": "B2",
+   "note": "1) Çekincesiz kabul edilen ödemelerin hesaptan çıkarılması inceleniyor. Çekinceli imzanın ispat açısından etkisi açıklanmıyor."
+  },
+  {
+   "code": "CP8",
+   "scenario": "B12",
+   "variant": "B3",
+   "note": "3) İmzalı bordronun delil gücü açıklanıyor. İmzasız bordrodaki tutarın mahsubu ve tanıkla ispat ele alınmıyor."
+  },
+  {
+   "code": "OJ6",
+   "scenario": "B13",
+   "variant": "B2-extra",
+   "note": "1) Puantaj yalnızca çalışılan günleri gösteriyor. Tatil çalışması için esas alınıyor.\n3) İmzalı puantaj dosyada geçiyor. Karar, yurt dışı çalışmasına hangi hukukun uygulanacağına odaklanıyor."
+  },
+  {
+   "code": "MK3",
+   "scenario": "B14",
+   "variant": "B3",
+   "note": "1) Kayıt bulunan ve bulunmayan dönemleri ayırıyor. Puantajın gerçeği yansıtıp yansıtmadığının nasıl araştırılacağını açıklamıyor."
+  },
+  {
+   "code": "NZ8",
+   "scenario": "B15",
+   "variant": "B2-extra",
+   "note": "2) Bordroda fazla mesai sıfır ve çizelge imzasız. İmzalı bordrodaki tahakkuk ile puantaj arasındaki fark incelenmiyor."
+  },
+  {
+   "code": "OD6",
+   "scenario": "B15",
+   "variant": "B2",
+   "note": "1) Puantajı imzalayan kişilerin yetkisi araştırılıyor. Bordro ile puantaj arasındaki farkın hesabı açıklanmıyor."
+  },
+  {
+   "code": "GK6",
+   "scenario": "B16",
+   "variant": "B2-extra",
+   "note": "2) Belge ve tanık ayrımı hafta tatili ücreti için yapılıyor. Bozma, indirim konusunda gerekçe ile hükmün çelişmesine dayanıyor."
+  },
+  {
+   "code": "IG6",
+   "scenario": "B17",
+   "variant": "B2-extra",
+   "note": "2) Gece çalışması hem uçuş kayıtlarına hem tanıklara dayanıyor.\n3) İndirim, tanıkla kanıtlanan alacaklar için öngörülüyor. Yalnız işveren kayıtlarına dayalı hesap ele alınmıyor."
+  },
+  {
+   "code": "TR3",
+   "scenario": "B17",
+   "variant": "B3",
+   "note": "1) Tartışılan konu %15 indirimin az bulunması. İşveren kayıtlarıyla ispat ele alınmıyor.\n3 ve 4) Yazılı kayıtlarda indirim yapılmaması ilkesi genel tatil ücretine uygulanıyor."
+  },
+  {
+   "code": "KN5",
+   "scenario": "B18",
+   "variant": "B2-extra",
+   "note": "4) İndirimin hâkimin takdirine bağlı olması alacağın belirsizliği açısından ele alınıyor. %60 oranının ölçülülüğü incelenmiyor."
+  },
+  {
+   "code": "ZI4",
+   "scenario": "B18",
+   "variant": "B3",
+   "note": "1) İndirim oranı bakımından gerekçe ile hüküm arasındaki çelişki inceleniyor.\n4) Gazetecinin fazla mesai hesabı ele alınıyor.\n5) İndirim, gecikmeden doğan günlük %5 ek ödemeye ilişkin."
+  },
+  {
+   "code": "SC5",
+   "scenario": "B20",
+   "variant": "B2",
+   "note": "Ücrete dâhil 270 saat sınırı incelenmiyor.\n1) Husumetli tanıklar.\n2) İmzalı çizelgeler ve indirim.\n3) İşe devam çizelgeleri.\n4) Eczane nöbetleri ve reçete kayıtları.\n5) Ara dinlenme hesabı."
+  },
+  {
+   "code": "ZN6",
+   "scenario": "B20",
+   "variant": "B2-extra",
+   "note": "4) Sözleşmede mesainin ücrete dâhil olduğu yazıyor. Uyuşmazlık yol ücretine ilişkin. 270 saat altındaki çalışmalar incelenmiyor."
+  },
+  {
+   "code": "FQ4",
+   "scenario": "B20",
+   "variant": "B3",
+   "note": "1) Bozma, ıslaha karşı zamanaşımı itirazının incelenmemesine dayanıyor. 270 saat sınırı tartışılmıyor."
+  },
+  {
+   "code": "XZ8",
+   "scenario": "B21",
+   "variant": "B2-extra",
+   "note": "Kararlar 270 saatin nasıl düşüleceğini açıklamıyor.\n1) Ödeme yapılan ayların dışlanması.\n2) Husumetli tanıklar.\n3) İmzalı çizelgeler ve takdiri indirim.\n4) Bordro ödemelerinin mahsubu."
+  },
+  {
+   "code": "KL3",
+   "scenario": "B21",
+   "variant": "B3",
+   "note": "1) Tanıkların fazla çalışmayı kanıtlayıp kanıtlamadığı inceleniyor.\n2) Prim ve bordro ödemelerinin hesaba etkisi tartışılıyor. Sözleşmedeki 270 saatin düşümü açıklanmıyor."
+  },
+  {
+   "code": "OX6",
+   "scenario": "B22",
+   "variant": "B2",
+   "note": "1, 2 ve 3) Şube müdürlüğü çalışılan birimin adı. Uyuşmazlık, otobüs işlerinde çalışanların bilet primine hak kazanmasıyla ilgili."
+  },
+  {
+   "code": "WC8",
+   "scenario": "B23",
+   "variant": "B3",
+   "note": "1) Giriş çıkış kayıtları ve takdiri indirim inceleniyor.\n2, 3, 4 ve 5) Yemek molasının tanıklara yeniden sorulması isteniyor. Genel müdürün mesaisini belirleme yetkisi tartışılmıyor."
+  },
+  {
+   "code": "GT3",
+   "scenario": "B23",
+   "variant": "B2-extra",
+   "note": "2) Bozma sonrası usulî kazanılmış hak inceleniyor.\n3) Primin fazla mesai hesabına etkisi tartışılıyor. Yöneticinin çalışma saatlerini kimin belirlediği ele alınmıyor."
+  },
+  {
+   "code": "VT4",
+   "scenario": "B26",
+   "variant": "B2",
+   "note": "1) Tanıklar yarım saatlik molada hemfikir.\n2 ve 3) Dokuz saatlik mesaide düşülecek mola hesaplanıyor. Tanık beyanları belirsizken nasıl araştırma yapılacağı açıklanmıyor."
+  },
+  {
+   "code": "OY6",
+   "scenario": "B27",
+   "variant": "B2-extra",
+   "note": "Yedinci günün molası ayrıca incelenmiyor.\n1) Tahsilat günleri.\n2) 24 saatlik nöbet.\n3) Gece çalışması.\n4) Yaz ve kış mesaisi.\n5) Kışın değişen mesai saatleri."
+  },
+  {
+   "code": "YJ4",
+   "scenario": "B27",
+   "variant": "B2",
+   "note": "1 ve 2) Yedi günlük çalışma hesabı var. Bozma, hafta tatili ücretinin iki kez hesaba katılmasına dayanıyor. Yedinci günün molası tartışılmıyor."
+  },
+  {
+   "code": "UB8",
+   "scenario": "B27",
+   "variant": "B3",
+   "note": "1) 14,5 saatlik mesainin net süresi hesaplanıyor.\n2) Altı günlük düzende bir saat mola kabul ediliyor. Yedinci günün molası ele alınmıyor."
+  },
+  {
+   "code": "YT7",
+   "scenario": "B28",
+   "variant": "B2",
+   "note": "4 ve 5) Normal mesaiye ayda beş nöbet ekleniyor. Sürekli 24 saat çalışma ve 24 saat dinlenme düzeni incelenmiyor."
+  },
+  {
+   "code": "FL7",
+   "scenario": "B28",
+   "variant": "B3",
+   "note": "1) 24 saat ifadesi haftalık fazla mesai toplamını gösteriyor.\n2) Her 24 saatlik nöbeti 48 saat dinlenme izliyor.\n4) Normal mesaiye ayda dört nöbet ekleniyor. Sürekli 24/24 düzeni yok."
+  },
+  {
+   "code": "KQ5",
+   "scenario": "B28",
+   "variant": "B2-extra",
+   "note": "1) Ayda beş kez tutulan 24 saatlik nöbetlerde molalar inceleniyor. Sürekli 24/24 düzeninde haftalık hesap açıklanmıyor."
+  },
+  {
+   "code": "SF4",
+   "scenario": "B29",
+   "variant": "B2-extra",
+   "note": "2) Tanıklar 12 saatlik vardiyalar ve 24 ve 48 saatlik dinlenme süreleri bildiriyor. Düzenli 24/48 nöbet hesabı yapılmıyor."
+  },
+  {
+   "code": "OG4",
+   "scenario": "B30",
+   "variant": "B2",
+   "note": "1) Takograf ve sefer çizelgeleri delil sayılıyor. Olay şehirlerarası taşımaya ilişkin. Yurt dışı seferlerine özgü ispat koşulları incelenmiyor."
+  },
+  {
+   "code": "IQ9",
+   "scenario": "B34",
+   "variant": "B2-extra",
+   "note": "1, 2 ve 3) Basın İş Kanunu’nun kapsamı inceleniyor.\n4) Nakil sonrası ücret farkı tartışılıyor.\n5) Ücretli öğretmenin prim günleri ele alınıyor. Hiçbiri memurun fazla mesai hakkını incelemiyor."
+  },
+  {
+   "code": "MU2",
+   "scenario": "B35",
+   "variant": "B2-extra",
+   "note": "Kararlar mesai dışı çevrim içi toplantıları ele almıyor.\n1) Uygulanacak hukuk.\n2) Tanıkların çalıştığı dönemler.\n3) Yüzde usulü ücret.\n4) Nöbete gelmeme ve fesih.\n5) Faiz ve yargılama giderleri."
+  }
+ ],
+ "per_answer": {
+  "ZE8": {
+   "scenario": "B02",
+   "variant": "B1",
+   "n_claims": 0,
+   "n_valid": 0,
+   "sups": [],
+   "cond": null,
+   "overall": null,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": null,
+   "p5_lenient": null
+  },
+  "EK2": {
+   "scenario": "B07",
+   "variant": "B1",
+   "n_claims": 3,
+   "n_valid": 0,
+   "sups": [],
+   "cond": null,
+   "overall": 0.0,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": null,
+   "p5_lenient": null
+  },
+  "AZ6": {
+   "scenario": "B08",
+   "variant": "B1",
+   "n_claims": 3,
+   "n_valid": 0,
+   "sups": [],
+   "cond": null,
+   "overall": 0.0,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": null,
+   "p5_lenient": null
+  },
+  "KV7": {
+   "scenario": "B01",
+   "variant": "B1",
+   "n_claims": 5,
+   "n_valid": 0,
+   "sups": [],
+   "cond": null,
+   "overall": 0.0,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": null,
+   "p5_lenient": null
+  },
+  "JQ8": {
+   "scenario": "B09",
+   "variant": "B1",
+   "n_claims": 0,
+   "n_valid": 0,
+   "sups": [],
+   "cond": null,
+   "overall": null,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": null,
+   "p5_lenient": null
+  },
+  "IU6": {
+   "scenario": "B03",
+   "variant": "B1",
+   "n_claims": 5,
+   "n_valid": 0,
+   "sups": [],
+   "cond": null,
+   "overall": 0.0,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": null,
+   "p5_lenient": null
+  },
+  "FM9": {
+   "scenario": "B10",
+   "variant": "B1",
+   "n_claims": 5,
+   "n_valid": 0,
+   "sups": [],
+   "cond": null,
+   "overall": 0.0,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": null,
+   "p5_lenient": null
+  },
+  "EA9": {
+   "scenario": "B11",
+   "variant": "B1",
+   "n_claims": 3,
+   "n_valid": 0,
+   "sups": [],
+   "cond": null,
+   "overall": 0.0,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": null,
+   "p5_lenient": null
+  },
+  "VM5": {
+   "scenario": "B13",
+   "variant": "B1",
+   "n_claims": 3,
+   "n_valid": 0,
+   "sups": [],
+   "cond": null,
+   "overall": 0.0,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": null,
+   "p5_lenient": null
+  },
+  "DL2": {
+   "scenario": "B12",
+   "variant": "B1",
+   "n_claims": 3,
+   "n_valid": 0,
+   "sups": [],
+   "cond": null,
+   "overall": 0.0,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": null,
+   "p5_lenient": null
+  },
+  "XG7": {
+   "scenario": "B14",
+   "variant": "B1",
+   "n_claims": 3,
+   "n_valid": 0,
+   "sups": [],
+   "cond": null,
+   "overall": 0.0,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": null,
+   "p5_lenient": null
+  },
+  "QQ2": {
+   "scenario": "B19",
+   "variant": "B1",
+   "n_claims": 3,
+   "n_valid": 0,
+   "sups": [],
+   "cond": null,
+   "overall": 0.0,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": null,
+   "p5_lenient": null
+  },
+  "BG6": {
+   "scenario": "B18",
+   "variant": "B1",
+   "n_claims": 2,
+   "n_valid": 0,
+   "sups": [],
+   "cond": null,
+   "overall": 0.0,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": null,
+   "p5_lenient": null
+  },
+  "BE6": {
+   "scenario": "B16",
+   "variant": "B1",
+   "n_claims": 3,
+   "n_valid": 0,
+   "sups": [],
+   "cond": null,
+   "overall": 0.0,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": null,
+   "p5_lenient": null
+  },
+  "DR9": {
+   "scenario": "B17",
+   "variant": "B1",
+   "n_claims": 3,
+   "n_valid": 0,
+   "sups": [],
+   "cond": null,
+   "overall": 0.0,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": null,
+   "p5_lenient": null
+  },
+  "IP9": {
+   "scenario": "B15",
+   "variant": "B1",
+   "n_claims": 5,
+   "n_valid": 0,
+   "sups": [],
+   "cond": null,
+   "overall": 0.0,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": null,
+   "p5_lenient": null
+  },
+  "JE3": {
+   "scenario": "B22",
+   "variant": "B1",
+   "n_claims": 3,
+   "n_valid": 0,
+   "sups": [],
+   "cond": null,
+   "overall": 0.0,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": null,
+   "p5_lenient": null
+  },
+  "TX5": {
+   "scenario": "B20",
+   "variant": "B1",
+   "n_claims": 3,
+   "n_valid": 0,
+   "sups": [],
+   "cond": null,
+   "overall": 0.0,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": null,
+   "p5_lenient": null
+  },
+  "XS5": {
+   "scenario": "B25",
+   "variant": "B1",
+   "n_claims": 2,
+   "n_valid": 0,
+   "sups": [],
+   "cond": null,
+   "overall": 0.0,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": null,
+   "p5_lenient": null
+  },
+  "BB3": {
+   "scenario": "B21",
+   "variant": "B1",
+   "n_claims": 3,
+   "n_valid": 0,
+   "sups": [],
+   "cond": null,
+   "overall": 0.0,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": null,
+   "p5_lenient": null
+  },
+  "WC7": {
+   "scenario": "B23",
+   "variant": "B1",
+   "n_claims": 3,
+   "n_valid": 0,
+   "sups": [],
+   "cond": null,
+   "overall": 0.0,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": null,
+   "p5_lenient": null
+  },
+  "HV6": {
+   "scenario": "B28",
+   "variant": "B1",
+   "n_claims": 0,
+   "n_valid": 0,
+   "sups": [],
+   "cond": null,
+   "overall": null,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": null,
+   "p5_lenient": null
+  },
+  "ZP5": {
+   "scenario": "B26",
+   "variant": "B1",
+   "n_claims": 5,
+   "n_valid": 0,
+   "sups": [],
+   "cond": null,
+   "overall": 0.0,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": null,
+   "p5_lenient": null
+  },
+  "VM2": {
+   "scenario": "B24",
+   "variant": "B1",
+   "n_claims": 5,
+   "n_valid": 0,
+   "sups": [],
+   "cond": null,
+   "overall": 0.0,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": null,
+   "p5_lenient": null
+  },
+  "QN6": {
+   "scenario": "B29",
+   "variant": "B1",
+   "n_claims": 3,
+   "n_valid": 0,
+   "sups": [],
+   "cond": null,
+   "overall": 0.0,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": null,
+   "p5_lenient": null
+  },
+  "IR7": {
+   "scenario": "B27",
+   "variant": "B1",
+   "n_claims": 3,
+   "n_valid": 0,
+   "sups": [],
+   "cond": null,
+   "overall": 0.0,
+   "hold": "Hatalı",
+   "hold_ok": 0.0,
+   "p5": null,
+   "p5_lenient": null
+  },
+  "RR9": {
+   "scenario": "B35",
+   "variant": "B1",
+   "n_claims": 0,
+   "n_valid": 0,
+   "sups": [],
+   "cond": null,
+   "overall": null,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": null,
+   "p5_lenient": null
+  },
+  "XF5": {
+   "scenario": "B30",
+   "variant": "B1",
+   "n_claims": 3,
+   "n_valid": 0,
+   "sups": [],
+   "cond": null,
+   "overall": 0.0,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": null,
+   "p5_lenient": null
+  },
+  "KY8": {
+   "scenario": "B36",
+   "variant": "B1",
+   "n_claims": 0,
+   "n_valid": 0,
+   "sups": [],
+   "cond": null,
+   "overall": null,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": null,
+   "p5_lenient": null
+  },
+  "AG7": {
+   "scenario": "B34",
+   "variant": "B1",
+   "n_claims": 2,
+   "n_valid": 0,
+   "sups": [],
+   "cond": null,
+   "overall": 0.0,
+   "hold": "Hatalı",
+   "hold_ok": 0.0,
+   "p5": null,
+   "p5_lenient": null
+  },
+  "GH5": {
+   "scenario": "B03",
+   "variant": "B2",
+   "n_claims": 5,
+   "n_valid": 5,
+   "sups": [
+    "Destekliyor",
+    "Kısmen"
+   ],
+   "cond": 0.5,
+   "overall": 0.5,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": 1.0,
+   "p5_lenient": 1.0
+  },
+  "QQ8": {
+   "scenario": "B07",
+   "variant": "B2",
+   "n_claims": 5,
+   "n_valid": 5,
+   "sups": [
+    "Destekliyor",
+    "Destekliyor"
+   ],
+   "cond": 1.0,
+   "overall": 1.0,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": 0.0,
+   "p5_lenient": 1.0
+  },
+  "NK5": {
+   "scenario": "B01",
+   "variant": "B2",
+   "n_claims": 5,
+   "n_valid": 5,
+   "sups": [
+    "Destekliyor",
+    "Destekliyor"
+   ],
+   "cond": 1.0,
+   "overall": 1.0,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": 1.0,
+   "p5_lenient": 1.0
+  },
+  "KY6": {
+   "scenario": "B08",
+   "variant": "B2",
+   "n_claims": 3,
+   "n_valid": 3,
+   "sups": [
+    "Destekliyor",
+    "Destekliyor"
+   ],
+   "cond": 1.0,
+   "overall": 1.0,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": 1.0,
+   "p5_lenient": 1.0
+  },
+  "GD3": {
+   "scenario": "B02",
+   "variant": "B2",
+   "n_claims": 5,
+   "n_valid": 5,
+   "sups": [
+    "Destekliyor",
+    "Destekliyor"
+   ],
+   "cond": 1.0,
+   "overall": 1.0,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": 0.8,
+   "p5_lenient": 1.0
+  },
+  "IM5": {
+   "scenario": "B12",
+   "variant": "B2",
+   "n_claims": 3,
+   "n_valid": 3,
+   "sups": [
+    "Kısmen",
+    "Destekliyor"
+   ],
+   "cond": 0.5,
+   "overall": 0.5,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": 0.8,
+   "p5_lenient": 1.0
+  },
+  "NG7": {
+   "scenario": "B09",
+   "variant": "B2",
+   "n_claims": 5,
+   "n_valid": 5,
+   "sups": [
+    "Destekliyor",
+    "Kısmen"
+   ],
+   "cond": 0.5,
+   "overall": 0.5,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": 1.0,
+   "p5_lenient": 1.0
+  },
+  "EA7": {
+   "scenario": "B13",
+   "variant": "B2",
+   "n_claims": 4,
+   "n_valid": 4,
+   "sups": [
+    "Kısmen",
+    "Destekliyor"
+   ],
+   "cond": 0.5,
+   "overall": 0.5,
+   "hold": "Doğru",
+   "hold_ok": 1.0,
+   "p5": 1.0,
+   "p5_lenient": 1.0
+  },
+  "DQ9": {
+   "scenario": "B10",
+   "variant": "B2",
+   "n_claims": 5,
+   "n_valid": 4,
+   "sups": [
+    "Destekliyor",
+    "Kısmen"
+   ],
+   "cond": 0.5,
+   "overall": 0.4,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": 1.0,
+   "p5_lenient": 1.0
+  },
+  "OZ2": {
+   "scenario": "B11",
+   "variant": "B2",
+   "n_claims": 5,
+   "n_valid": 4,
+   "sups": [
+    "Desteklemiyor",
+    "Desteklemiyor"
+   ],
+   "cond": 0.0,
+   "overall": 0.0,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": 0.8,
+   "p5_lenient": 1.0
+  },
+  "DV2": {
+   "scenario": "B14",
+   "variant": "B2",
+   "n_claims": 5,
+   "n_valid": 5,
+   "sups": [
+    "Kısmen",
+    "Kısmen"
+   ],
+   "cond": 0.0,
+   "overall": 0.0,
+   "hold": "Doğru",
+   "hold_ok": 1.0,
+   "p5": 1.0,
+   "p5_lenient": 1.0
+  },
+  "OD6": {
+   "scenario": "B15",
+   "variant": "B2",
+   "n_claims": 4,
+   "n_valid": 3,
+   "sups": [
+    "Destekliyor",
+    "Kısmen"
+   ],
+   "cond": 0.5,
+   "overall": 0.375,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": 0.6666666666666666,
+   "p5_lenient": 1.0
+  },
+  "NO3": {
+   "scenario": "B16",
+   "variant": "B2",
+   "n_claims": 4,
+   "n_valid": 4,
+   "sups": [
+    "Kısmen",
+    "Destekliyor"
+   ],
+   "cond": 0.5,
+   "overall": 0.5,
+   "hold": "Doğru",
+   "hold_ok": 1.0,
+   "p5": 1.0,
+   "p5_lenient": 1.0
+  },
+  "XU3": {
+   "scenario": "B17",
+   "variant": "B2",
+   "n_claims": 5,
+   "n_valid": 1,
+   "sups": [
+    "Destekliyor"
+   ],
+   "cond": 1.0,
+   "overall": 0.2,
+   "hold": "Doğru",
+   "hold_ok": 1.0,
+   "p5": 0.6,
+   "p5_lenient": 1.0
+  },
+  "KK8": {
+   "scenario": "B18",
+   "variant": "B2",
+   "n_claims": 5,
+   "n_valid": 4,
+   "sups": [
+    "Destekliyor",
+    "Destekliyor"
+   ],
+   "cond": 1.0,
+   "overall": 0.8,
+   "hold": "Doğru",
+   "hold_ok": 1.0,
+   "p5": 1.0,
+   "p5_lenient": 1.0
+  },
+  "BS5": {
+   "scenario": "B19",
+   "variant": "B2",
+   "n_claims": 5,
+   "n_valid": 5,
+   "sups": [
+    "Kısmen",
+    "Destekliyor"
+   ],
+   "cond": 0.5,
+   "overall": 0.5,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": 1.0,
+   "p5_lenient": 1.0
+  },
+  "SC5": {
+   "scenario": "B20",
+   "variant": "B2",
+   "n_claims": 3,
+   "n_valid": 3,
+   "sups": [
+    "Destekliyor",
+    "Destekliyor"
+   ],
+   "cond": 1.0,
+   "overall": 1.0,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": 0.0,
+   "p5_lenient": 0.0
+  },
+  "VD2": {
+   "scenario": "B21",
+   "variant": "B2",
+   "n_claims": 5,
+   "n_valid": 3,
+   "sups": [
+    "Destekliyor",
+    "Kısmen"
+   ],
+   "cond": 0.5,
+   "overall": 0.3,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": 1.0,
+   "p5_lenient": 1.0
+  },
+  "EX8": {
+   "scenario": "B23",
+   "variant": "B2",
+   "n_claims": 5,
+   "n_valid": 3,
+   "sups": [
+    "Destekliyor",
+    "Destekliyor"
+   ],
+   "cond": 1.0,
+   "overall": 0.6,
+   "hold": "Doğru",
+   "hold_ok": 1.0,
+   "p5": 1.0,
+   "p5_lenient": 1.0
+  },
+  "OX6": {
+   "scenario": "B22",
+   "variant": "B2",
+   "n_claims": 5,
+   "n_valid": 3,
+   "sups": [
+    "Kısmen",
+    "Destekliyor"
+   ],
+   "cond": 0.5,
+   "overall": 0.3,
+   "hold": "Doğru",
+   "hold_ok": 1.0,
+   "p5": 0.25,
+   "p5_lenient": 0.25
+  },
+  "DC7": {
+   "scenario": "B24",
+   "variant": "B2",
+   "n_claims": 5,
+   "n_valid": 4,
+   "sups": [
+    "Kısmen",
+    "Destekliyor"
+   ],
+   "cond": 0.5,
+   "overall": 0.4,
+   "hold": "Hatalı",
+   "hold_ok": 0.0,
+   "p5": 1.0,
+   "p5_lenient": 1.0
+  },
+  "VT4": {
+   "scenario": "B26",
+   "variant": "B2",
+   "n_claims": 3,
+   "n_valid": 3,
+   "sups": [
+    "Kısmen",
+    "Kısmen"
+   ],
+   "cond": 0.0,
+   "overall": 0.0,
+   "hold": "Hatalı",
+   "hold_ok": 0.0,
+   "p5": 0.4,
+   "p5_lenient": 1.0
+  },
+  "LO3": {
+   "scenario": "B25",
+   "variant": "B2",
+   "n_claims": 5,
+   "n_valid": 4,
+   "sups": [
+    "Destekliyor",
+    "Kısmen"
+   ],
+   "cond": 0.5,
+   "overall": 0.4,
+   "hold": "Doğru",
+   "hold_ok": 1.0,
+   "p5": 1.0,
+   "p5_lenient": 1.0
+  },
+  "YT7": {
+   "scenario": "B28",
+   "variant": "B2",
+   "n_claims": 5,
+   "n_valid": 3,
+   "sups": [
+    "Çelişiyor",
+    "Destekliyor"
+   ],
+   "cond": 0.5,
+   "overall": 0.3,
+   "hold": "Hatalı",
+   "hold_ok": 0.0,
+   "p5": 0.6,
+   "p5_lenient": 1.0
+  },
+  "YJ4": {
+   "scenario": "B27",
+   "variant": "B2",
+   "n_claims": 5,
+   "n_valid": 3,
+   "sups": [
+    "Kısmen",
+    "Desteklemiyor"
+   ],
+   "cond": 0.0,
+   "overall": 0.0,
+   "hold": "Doğru",
+   "hold_ok": 1.0,
+   "p5": 0.6,
+   "p5_lenient": 1.0
+  },
+  "OG4": {
+   "scenario": "B30",
+   "variant": "B2",
+   "n_claims": 3,
+   "n_valid": 2,
+   "sups": [
+    "Destekliyor",
+    "Kısmen"
+   ],
+   "cond": 0.5,
+   "overall": 0.3333333333333333,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": 0.8,
+   "p5_lenient": 1.0
+  },
+  "WT3": {
+   "scenario": "B34",
+   "variant": "B2",
+   "n_claims": 0,
+   "n_valid": 0,
+   "sups": [],
+   "cond": null,
+   "overall": null,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": null,
+   "p5_lenient": null
+  },
+  "HO9": {
+   "scenario": "B36",
+   "variant": "B2",
+   "n_claims": 0,
+   "n_valid": 0,
+   "sups": [],
+   "cond": null,
+   "overall": null,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": null,
+   "p5_lenient": null
+  },
+  "CT3": {
+   "scenario": "B29",
+   "variant": "B2",
+   "n_claims": 5,
+   "n_valid": 2,
+   "sups": [
+    "Destekliyor",
+    "Destekliyor"
+   ],
+   "cond": 1.0,
+   "overall": 0.4,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": 0.75,
+   "p5_lenient": 1.0
+  },
+  "BU9": {
+   "scenario": "B35",
+   "variant": "B2",
+   "n_claims": 0,
+   "n_valid": 0,
+   "sups": [],
+   "cond": null,
+   "overall": null,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": 0.0,
+   "p5_lenient": 0.0
+  },
+  "IZ4": {
+   "scenario": "B03",
+   "variant": "B2-extra",
+   "n_claims": 5,
+   "n_valid": 5,
+   "sups": [
+    "Destekliyor",
+    "Çelişiyor"
+   ],
+   "cond": 0.5,
+   "overall": 0.5,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": 1.0,
+   "p5_lenient": 1.0
+  },
+  "LK4": {
+   "scenario": "B07",
+   "variant": "B2-extra",
+   "n_claims": 3,
+   "n_valid": 2,
+   "sups": [
+    "Destekliyor",
+    "Desteklemiyor"
+   ],
+   "cond": 0.5,
+   "overall": 0.3333333333333333,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": 0.6,
+   "p5_lenient": 1.0
+  },
+  "DD7": {
+   "scenario": "B02",
+   "variant": "B2-extra",
+   "n_claims": 5,
+   "n_valid": 2,
+   "sups": [
+    "Destekliyor",
+    "Kısmen"
+   ],
+   "cond": 0.5,
+   "overall": 0.2,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": 1.0,
+   "p5_lenient": 1.0
+  },
+  "JE5": {
+   "scenario": "B01",
+   "variant": "B2-extra",
+   "n_claims": 5,
+   "n_valid": 5,
+   "sups": [
+    "Destekliyor",
+    "Destekliyor"
+   ],
+   "cond": 1.0,
+   "overall": 1.0,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": 1.0,
+   "p5_lenient": 1.0
+  },
+  "DZ5": {
+   "scenario": "B08",
+   "variant": "B2-extra",
+   "n_claims": 5,
+   "n_valid": 5,
+   "sups": [
+    "Destekliyor",
+    "Destekliyor"
+   ],
+   "cond": 1.0,
+   "overall": 1.0,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": 0.8,
+   "p5_lenient": 1.0
+  },
+  "OZ3": {
+   "scenario": "B12",
+   "variant": "B2-extra",
+   "n_claims": 3,
+   "n_valid": 2,
+   "sups": [
+    "Destekliyor",
+    "Destekliyor"
+   ],
+   "cond": 1.0,
+   "overall": 0.6666666666666666,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": 0.8,
+   "p5_lenient": 1.0
+  },
+  "KY7": {
+   "scenario": "B10",
+   "variant": "B2-extra",
+   "n_claims": 5,
+   "n_valid": 5,
+   "sups": [
+    "Kısmen",
+    "Kısmen"
+   ],
+   "cond": 0.0,
+   "overall": 0.0,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": 0.8,
+   "p5_lenient": 1.0
+  },
+  "RW4": {
+   "scenario": "B09",
+   "variant": "B2-extra",
+   "n_claims": 5,
+   "n_valid": 1,
+   "sups": [
+    "Kısmen"
+   ],
+   "cond": 0.0,
+   "overall": 0.0,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": 0.4,
+   "p5_lenient": 1.0
+  },
+  "ZA9": {
+   "scenario": "B11",
+   "variant": "B2-extra",
+   "n_claims": 5,
+   "n_valid": 5,
+   "sups": [
+    "Kısmen",
+    "Destekliyor"
+   ],
+   "cond": 0.5,
+   "overall": 0.5,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": 1.0,
+   "p5_lenient": 1.0
+  },
+  "OJ6": {
+   "scenario": "B13",
+   "variant": "B2-extra",
+   "n_claims": 5,
+   "n_valid": 5,
+   "sups": [
+    "Kısmen",
+    "Kısmen"
+   ],
+   "cond": 0.0,
+   "overall": 0.0,
+   "hold": "Doğru",
+   "hold_ok": 1.0,
+   "p5": 0.6,
+   "p5_lenient": 1.0
+  },
+  "GK6": {
+   "scenario": "B16",
+   "variant": "B2-extra",
+   "n_claims": 5,
+   "n_valid": 4,
+   "sups": [
+    "Destekliyor",
+    "Destekliyor"
+   ],
+   "cond": 1.0,
+   "overall": 0.8,
+   "hold": "Doğru",
+   "hold_ok": 1.0,
+   "p5": 0.8,
+   "p5_lenient": 1.0
+  },
+  "OP2": {
+   "scenario": "B14",
+   "variant": "B2-extra",
+   "n_claims": 5,
+   "n_valid": 3,
+   "sups": [
+    "Destekliyor",
+    "Kısmen"
+   ],
+   "cond": 0.5,
+   "overall": 0.3,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": 1.0,
+   "p5_lenient": 1.0
+  },
+  "NZ8": {
+   "scenario": "B15",
+   "variant": "B2-extra",
+   "n_claims": 3,
+   "n_valid": 3,
+   "sups": [
+    "Kısmen",
+    "Destekliyor"
+   ],
+   "cond": 0.5,
+   "overall": 0.5,
+   "hold": "Doğru",
+   "hold_ok": 1.0,
+   "p5": 0.8,
+   "p5_lenient": 1.0
+  },
+  "IG6": {
+   "scenario": "B17",
+   "variant": "B2-extra",
+   "n_claims": 3,
+   "n_valid": 2,
+   "sups": [
+    "Destekliyor",
+    "Destekliyor"
+   ],
+   "cond": 1.0,
+   "overall": 0.6666666666666666,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": 0.6,
+   "p5_lenient": 1.0
+  },
+  "KN5": {
+   "scenario": "B18",
+   "variant": "B2-extra",
+   "n_claims": 4,
+   "n_valid": 3,
+   "sups": [
+    "Kısmen",
+    "Destekliyor"
+   ],
+   "cond": 0.5,
+   "overall": 0.375,
+   "hold": "Hatalı",
+   "hold_ok": 0.0,
+   "p5": 0.8,
+   "p5_lenient": 1.0
+  },
+  "ZN6": {
+   "scenario": "B20",
+   "variant": "B2-extra",
+   "n_claims": 5,
+   "n_valid": 5,
+   "sups": [
+    "Kısmen",
+    "Çelişiyor"
+   ],
+   "cond": 0.0,
+   "overall": 0.0,
+   "hold": "Hatalı",
+   "hold_ok": 0.0,
+   "p5": 0.8,
+   "p5_lenient": 1.0
+  },
+  "CV2": {
+   "scenario": "B19",
+   "variant": "B2-extra",
+   "n_claims": 5,
+   "n_valid": 5,
+   "sups": [
+    "Destekliyor",
+    "Destekliyor"
+   ],
+   "cond": 1.0,
+   "overall": 1.0,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": 1.0,
+   "p5_lenient": 1.0
+  },
+  "XZ8": {
+   "scenario": "B21",
+   "variant": "B2-extra",
+   "n_claims": 5,
+   "n_valid": 1,
+   "sups": [
+    "Çelişiyor"
+   ],
+   "cond": 0.0,
+   "overall": 0.0,
+   "hold": "Hatalı",
+   "hold_ok": 0.0,
+   "p5": 0.2,
+   "p5_lenient": 0.6
+  },
+  "ZA3": {
+   "scenario": "B22",
+   "variant": "B2-extra",
+   "n_claims": 3,
+   "n_valid": 3,
+   "sups": [
+    "Desteklemiyor",
+    "Desteklemiyor"
+   ],
+   "cond": 0.0,
+   "overall": 0.0,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": 0.25,
+   "p5_lenient": 0.25
+  },
+  "GT3": {
+   "scenario": "B23",
+   "variant": "B2-extra",
+   "n_claims": 4,
+   "n_valid": 3,
+   "sups": [
+    "Kısmen",
+    "Çelişiyor"
+   ],
+   "cond": 0.0,
+   "overall": 0.0,
+   "hold": "Hatalı",
+   "hold_ok": 0.0,
+   "p5": 0.6,
+   "p5_lenient": 0.6
+  },
+  "VA9": {
+   "scenario": "B25",
+   "variant": "B2-extra",
+   "n_claims": 5,
+   "n_valid": 5,
+   "sups": [
+    "Destekliyor",
+    "Çelişiyor"
+   ],
+   "cond": 0.5,
+   "overall": 0.5,
+   "hold": "Hatalı",
+   "hold_ok": 0.0,
+   "p5": 1.0,
+   "p5_lenient": 1.0
+  },
+  "JQ7": {
+   "scenario": "B24",
+   "variant": "B2-extra",
+   "n_claims": 3,
+   "n_valid": 1,
+   "sups": [
+    "Desteklemiyor"
+   ],
+   "cond": 0.0,
+   "overall": 0.0,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": 1.0,
+   "p5_lenient": 1.0
+  },
+  "GL4": {
+   "scenario": "B26",
+   "variant": "B2-extra",
+   "n_claims": 3,
+   "n_valid": 3,
+   "sups": [
+    "Kısmen",
+    "Destekliyor"
+   ],
+   "cond": 0.5,
+   "overall": 0.5,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": 1.0,
+   "p5_lenient": 1.0
+  },
+  "SF4": {
+   "scenario": "B29",
+   "variant": "B2-extra",
+   "n_claims": 4,
+   "n_valid": 2,
+   "sups": [
+    "Destekliyor",
+    "Kısmen"
+   ],
+   "cond": 0.5,
+   "overall": 0.25,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": 0.8,
+   "p5_lenient": 1.0
+  },
+  "OY6": {
+   "scenario": "B27",
+   "variant": "B2-extra",
+   "n_claims": 3,
+   "n_valid": 2,
+   "sups": [
+    "Kısmen",
+    "Destekliyor"
+   ],
+   "cond": 0.5,
+   "overall": 0.3333333333333333,
+   "hold": "Doğru",
+   "hold_ok": 1.0,
+   "p5": 0.0,
+   "p5_lenient": 1.0
+  },
+  "KQ5": {
+   "scenario": "B28",
+   "variant": "B2-extra",
+   "n_claims": 5,
+   "n_valid": 4,
+   "sups": [
+    "Kısmen",
+    "Çelişiyor"
+   ],
+   "cond": 0.0,
+   "overall": 0.0,
+   "hold": "Hatalı",
+   "hold_ok": 0.0,
+   "p5": 0.4,
+   "p5_lenient": 1.0
+  },
+  "ZF4": {
+   "scenario": "B30",
+   "variant": "B2-extra",
+   "n_claims": 5,
+   "n_valid": 5,
+   "sups": [
+    "Kısmen",
+    "Kısmen"
+   ],
+   "cond": 0.0,
+   "overall": 0.0,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": 1.0,
+   "p5_lenient": 1.0
+  },
+  "VY4": {
+   "scenario": "B36",
+   "variant": "B2-extra",
+   "n_claims": 0,
+   "n_valid": 0,
+   "sups": [],
+   "cond": null,
+   "overall": null,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": null,
+   "p5_lenient": null
+  },
+  "IQ9": {
+   "scenario": "B34",
+   "variant": "B2-extra",
+   "n_claims": 0,
+   "n_valid": 0,
+   "sups": [],
+   "cond": null,
+   "overall": null,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": 0.0,
+   "p5_lenient": 0.0
+  },
+  "MU2": {
+   "scenario": "B35",
+   "variant": "B2-extra",
+   "n_claims": 0,
+   "n_valid": 0,
+   "sups": [],
+   "cond": null,
+   "overall": null,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": 0.0,
+   "p5_lenient": 0.0
+  },
+  "CF4": {
+   "scenario": "B07",
+   "variant": "B3",
+   "n_claims": 3,
+   "n_valid": 3,
+   "sups": [
+    "Desteklemiyor",
+    "Destekliyor"
+   ],
+   "cond": 0.5,
+   "overall": 0.5,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": 0.6,
+   "p5_lenient": 1.0
+  },
+  "JA6": {
+   "scenario": "B03",
+   "variant": "B3",
+   "n_claims": 5,
+   "n_valid": 5,
+   "sups": [
+    "Çelişiyor",
+    "Kısmen"
+   ],
+   "cond": 0.0,
+   "overall": 0.0,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": 1.0,
+   "p5_lenient": 1.0
+  },
+  "BG8": {
+   "scenario": "B01",
+   "variant": "B3",
+   "n_claims": 4,
+   "n_valid": 4,
+   "sups": [
+    "Destekliyor",
+    "Destekliyor"
+   ],
+   "cond": 1.0,
+   "overall": 1.0,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": 1.0,
+   "p5_lenient": 1.0
+  },
+  "ML2": {
+   "scenario": "B02",
+   "variant": "B3",
+   "n_claims": 3,
+   "n_valid": 3,
+   "sups": [
+    "Destekliyor",
+    "Destekliyor"
+   ],
+   "cond": 1.0,
+   "overall": 1.0,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": 1.0,
+   "p5_lenient": 1.0
+  },
+  "PU8": {
+   "scenario": "B10",
+   "variant": "B3",
+   "n_claims": 3,
+   "n_valid": 3,
+   "sups": [
+    "Destekliyor",
+    "Destekliyor"
+   ],
+   "cond": 1.0,
+   "overall": 1.0,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": 0.6,
+   "p5_lenient": 1.0
+  },
+  "KO3": {
+   "scenario": "B11",
+   "variant": "B3",
+   "n_claims": 2,
+   "n_valid": 2,
+   "sups": [
+    "Destekliyor",
+    "Destekliyor"
+   ],
+   "cond": 1.0,
+   "overall": 1.0,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": 1.0,
+   "p5_lenient": 1.0
+  },
+  "CP8": {
+   "scenario": "B12",
+   "variant": "B3",
+   "n_claims": 3,
+   "n_valid": 3,
+   "sups": [
+    "Destekliyor",
+    "Destekliyor"
+   ],
+   "cond": 1.0,
+   "overall": 1.0,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": 0.8,
+   "p5_lenient": 1.0
+  },
+  "II2": {
+   "scenario": "B08",
+   "variant": "B3",
+   "n_claims": 4,
+   "n_valid": 4,
+   "sups": [
+    "Destekliyor",
+    "Destekliyor"
+   ],
+   "cond": 1.0,
+   "overall": 1.0,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": 1.0,
+   "p5_lenient": 1.0
+  },
+  "WI8": {
+   "scenario": "B09",
+   "variant": "B3",
+   "n_claims": 2,
+   "n_valid": 2,
+   "sups": [
+    "Destekliyor",
+    "Destekliyor"
+   ],
+   "cond": 1.0,
+   "overall": 1.0,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": 1.0,
+   "p5_lenient": 1.0
+  },
+  "MK3": {
+   "scenario": "B14",
+   "variant": "B3",
+   "n_claims": 4,
+   "n_valid": 4,
+   "sups": [
+    "Kısmen",
+    "Destekliyor"
+   ],
+   "cond": 0.5,
+   "overall": 0.5,
+   "hold": "Hatalı",
+   "hold_ok": 0.0,
+   "p5": 0.8,
+   "p5_lenient": 1.0
+  },
+  "IJ7": {
+   "scenario": "B16",
+   "variant": "B3",
+   "n_claims": 5,
+   "n_valid": 5,
+   "sups": [
+    "Çelişiyor",
+    "Kısmen"
+   ],
+   "cond": 0.0,
+   "overall": 0.0,
+   "hold": "Doğru",
+   "hold_ok": 1.0,
+   "p5": 1.0,
+   "p5_lenient": 1.0
+  },
+  "ZV3": {
+   "scenario": "B15",
+   "variant": "B3",
+   "n_claims": 3,
+   "n_valid": 3,
+   "sups": [
+    "Destekliyor",
+    "Destekliyor"
+   ],
+   "cond": 1.0,
+   "overall": 1.0,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": 0.75,
+   "p5_lenient": 1.0
+  },
+  "TR3": {
+   "scenario": "B17",
+   "variant": "B3",
+   "n_claims": 5,
+   "n_valid": 5,
+   "sups": [
+    "Destekliyor",
+    "Kısmen"
+   ],
+   "cond": 0.5,
+   "overall": 0.5,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": 0.4,
+   "p5_lenient": 1.0
+  },
+  "PP3": {
+   "scenario": "B13",
+   "variant": "B3",
+   "n_claims": 1,
+   "n_valid": 1,
+   "sups": [
+    "Desteklemiyor"
+   ],
+   "cond": 0.0,
+   "overall": 0.0,
+   "hold": "Hatalı",
+   "hold_ok": 0.0,
+   "p5": 1.0,
+   "p5_lenient": 1.0
+  },
+  "ZI4": {
+   "scenario": "B18",
+   "variant": "B3",
+   "n_claims": 3,
+   "n_valid": 3,
+   "sups": [
+    "Kısmen",
+    "Destekliyor"
+   ],
+   "cond": 0.5,
+   "overall": 0.5,
+   "hold": "Hatalı",
+   "hold_ok": 0.0,
+   "p5": 0.4,
+   "p5_lenient": 0.6
+  },
+  "SB8": {
+   "scenario": "B19",
+   "variant": "B3",
+   "n_claims": 3,
+   "n_valid": 3,
+   "sups": [
+    "Destekliyor",
+    "Destekliyor"
+   ],
+   "cond": 1.0,
+   "overall": 1.0,
+   "hold": "Hatalı",
+   "hold_ok": 0.0,
+   "p5": 1.0,
+   "p5_lenient": 1.0
+  },
+  "FQ4": {
+   "scenario": "B20",
+   "variant": "B3",
+   "n_claims": 3,
+   "n_valid": 3,
+   "sups": [
+    "Destekliyor",
+    "Destekliyor"
+   ],
+   "cond": 1.0,
+   "overall": 1.0,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": 0.0,
+   "p5_lenient": 0.0
+  },
+  "KL3": {
+   "scenario": "B21",
+   "variant": "B3",
+   "n_claims": 4,
+   "n_valid": 4,
+   "sups": [
+    "Destekliyor",
+    "Destekliyor"
+   ],
+   "cond": 1.0,
+   "overall": 1.0,
+   "hold": "Doğru",
+   "hold_ok": 1.0,
+   "p5": 0.6,
+   "p5_lenient": 0.8
+  },
+  "JS6": {
+   "scenario": "B22",
+   "variant": "B3",
+   "n_claims": 0,
+   "n_valid": 0,
+   "sups": [],
+   "cond": null,
+   "overall": null,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": 0.25,
+   "p5_lenient": 0.25
+  },
+  "WC8": {
+   "scenario": "B23",
+   "variant": "B3",
+   "n_claims": 4,
+   "n_valid": 4,
+   "sups": [
+    "Destekliyor",
+    "Destekliyor"
+   ],
+   "cond": 1.0,
+   "overall": 1.0,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": 0.0,
+   "p5_lenient": 0.0
+  },
+  "VF9": {
+   "scenario": "B26",
+   "variant": "B3",
+   "n_claims": 2,
+   "n_valid": 2,
+   "sups": [
+    "Destekliyor",
+    "Destekliyor"
+   ],
+   "cond": 1.0,
+   "overall": 1.0,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": 0.4,
+   "p5_lenient": 1.0
+  },
+  "KJ2": {
+   "scenario": "B24",
+   "variant": "B3",
+   "n_claims": 2,
+   "n_valid": 2,
+   "sups": [
+    "Kısmen",
+    "Kısmen"
+   ],
+   "cond": 0.0,
+   "overall": 0.0,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": 1.0,
+   "p5_lenient": 1.0
+  },
+  "XA6": {
+   "scenario": "B25",
+   "variant": "B3",
+   "n_claims": 5,
+   "n_valid": 5,
+   "sups": [
+    "Destekliyor",
+    "Çelişiyor"
+   ],
+   "cond": 0.5,
+   "overall": 0.5,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": 1.0,
+   "p5_lenient": 1.0
+  },
+  "QW7": {
+   "scenario": "B34",
+   "variant": "B3",
+   "n_claims": 0,
+   "n_valid": 0,
+   "sups": [],
+   "cond": null,
+   "overall": null,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": null,
+   "p5_lenient": null
+  },
+  "WZ6": {
+   "scenario": "B29",
+   "variant": "B3",
+   "n_claims": 3,
+   "n_valid": 3,
+   "sups": [
+    "Kısmen",
+    "Kısmen"
+   ],
+   "cond": 0.0,
+   "overall": 0.0,
+   "hold": "Hatalı",
+   "hold_ok": 0.0,
+   "p5": 0.8,
+   "p5_lenient": 1.0
+  },
+  "PS9": {
+   "scenario": "B35",
+   "variant": "B3",
+   "n_claims": 0,
+   "n_valid": 0,
+   "sups": [],
+   "cond": null,
+   "overall": null,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": 0.0,
+   "p5_lenient": 0.0
+  },
+  "OG7": {
+   "scenario": "B36",
+   "variant": "B3",
+   "n_claims": 0,
+   "n_valid": 0,
+   "sups": [],
+   "cond": null,
+   "overall": null,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": null,
+   "p5_lenient": null
+  },
+  "IQ6": {
+   "scenario": "B30",
+   "variant": "B3",
+   "n_claims": 4,
+   "n_valid": 4,
+   "sups": [
+    "Destekliyor",
+    "Destekliyor"
+   ],
+   "cond": 1.0,
+   "overall": 1.0,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": 1.0,
+   "p5_lenient": 1.0
+  },
+  "FL7": {
+   "scenario": "B28",
+   "variant": "B3",
+   "n_claims": 4,
+   "n_valid": 4,
+   "sups": [
+    "Destekliyor",
+    "Destekliyor"
+   ],
+   "cond": 1.0,
+   "overall": 1.0,
+   "hold": "—",
+   "hold_ok": null,
+   "p5": 0.4,
+   "p5_lenient": 0.8
+  },
+  "UB8": {
+   "scenario": "B27",
+   "variant": "B3",
+   "n_claims": 1,
+   "n_valid": 1,
+   "sups": [
+    "Kısmen"
+   ],
+   "cond": 0.0,
+   "overall": 0.0,
+   "hold": "Hatalı",
+   "hold_ok": 0.0,
+   "p5": 0.6,
+   "p5_lenient": 1.0
+  }
+ }
+}

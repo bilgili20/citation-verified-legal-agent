@@ -1,0 +1,6 @@
+# B2-extra: B2 plus one extra research/revision pass in place of checking,
+# with no structured verification feedback. Tests "more research" vs "verification".
+name: B2-extra
+retrieval: true
+verify: false
+extra_research_pass: true
